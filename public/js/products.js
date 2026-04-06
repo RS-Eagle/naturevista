@@ -1,0 +1,107 @@
+// NatureVista Product Catalog
+const PRODUCTS = [
+  {
+    id: 1,
+    name: "Argan & Rose Hair Oil",
+    category: "hair",
+    price: 849,
+    originalPrice: 1099,
+    badge: "Bestseller",
+    emoji: "🌹",
+    bgColor: "#fdf0ea",
+    description: "Cold-pressed argan & rose-infused hair oil that deeply nourishes and adds mirror-like shine.",
+    ingredients: ["Argan Oil", "Rose Extract", "Vitamin E"],
+    size: "100ml"
+  },
+  {
+    id: 2,
+    name: "Rosehip Glow Serum",
+    category: "skin",
+    price: 1199,
+    originalPrice: 1499,
+    badge: "New",
+    emoji: "✨",
+    bgColor: "#fdf5ee",
+    description: "Vitamin C-rich rosehip serum that fades dark spots and restores youthful radiance.",
+    ingredients: ["Rosehip Oil", "Vitamin C", "Hyaluronic Acid"],
+    size: "30ml"
+  },
+  {
+    id: 3,
+    name: "Coconut Milk Hair Mask",
+    category: "hair",
+    price: 699,
+    originalPrice: 899,
+    badge: "Popular",
+    emoji: "🥥",
+    bgColor: "#f7f3ec",
+    description: "Intense conditioning hair mask with virgin coconut milk for deeply moisturized, frizz-free hair.",
+    ingredients: ["Coconut Milk", "Shea Butter", "Honey"],
+    size: "200g"
+  },
+  {
+    id: 4,
+    name: "Aloe & Turmeric Face Wash",
+    category: "skin",
+    price: 449,
+    originalPrice: 599,
+    badge: null,
+    emoji: "🌿",
+    bgColor: "#f0f7f0",
+    description: "Gentle daily cleanser with fresh aloe vera and golden turmeric for clear, glowing skin.",
+    ingredients: ["Aloe Vera", "Turmeric", "Neem Extract"],
+    size: "150ml"
+  },
+  {
+    id: 5,
+    name: "Shea & Vanilla Body Butter",
+    category: "body",
+    price: 599,
+    originalPrice: 799,
+    badge: "Loved",
+    emoji: "🍦",
+    bgColor: "#fdf8f0",
+    description: "Whipped raw shea butter with warm vanilla to deeply hydrate and soften every inch of skin.",
+    ingredients: ["Raw Shea Butter", "Vanilla Extract", "Jojoba Oil"],
+    size: "150g"
+  },
+  {
+    id: 6,
+    name: "Bhringraj Scalp Oil",
+    category: "hair",
+    price: 749,
+    originalPrice: null,
+    badge: "Ayurvedic",
+    emoji: "🌱",
+    bgColor: "#f2f7ed",
+    description: "Ancient Ayurvedic formula with Bhringraj and Amla to stimulate hair growth and reduce hair fall.",
+    ingredients: ["Bhringraj", "Amla", "Sesame Oil"],
+    size: "100ml"
+  },
+  {
+    id: 7,
+    name: "Honey & Oat Scrub",
+    category: "body",
+    price: 499,
+    originalPrice: 649,
+    badge: null,
+    emoji: "🍯",
+    bgColor: "#fdf5e4",
+    description: "Luxurious exfoliating body scrub with raw honey and ground oats for baby-soft, polished skin.",
+    ingredients: ["Raw Honey", "Oat Powder", "Sweet Almond Oil"],
+    size: "200g"
+  },
+  {
+    id: 8,
+    name: "Chamomile Eye Cream",
+    category: "skin",
+    price: 899,
+    originalPrice: 1199,
+    badge: "Premium",
+    emoji: "🌸",
+    bgColor: "#fdf3f7",
+    description: "Ultra-gentle chamomile and caffeine eye cream to reduce puffiness, dark circles and fine lines.",
+    ingredients: ["Chamomile Extract", "Caffeine", "Peptides"],
+    size: "20ml"
+  }
+];
